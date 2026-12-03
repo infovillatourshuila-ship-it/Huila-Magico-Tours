@@ -1,0 +1,83 @@
+HUILA MÁGICO TOURS - Página web
+
+Abre index.html en tu navegador para verla.
+
+CARPETAS
+  css/            estilos (los colores están en las variables de la primera línea de styles.css)
+  js/main.js      configuración: WhatsApp, Instagram, video, fotos de la galería, hoteles y mensajes de la mascota
+  images/logo.png logo de la empresa
+  images/tours/   fotos de cada paquete (ya cargadas)
+  images/galeria/ 30 fotos de la galería (foto-01.jpg ... foto-30.jpg)
+  images/hoteles/ fotos de los hoteles (una carpeta por hotel)
+  video/          destinos.mp4 (video principal de la portada) y portada.jpg (imagen previa)
+
+VIDEO PRINCIPAL
+  Es video/destinos.mp4 (versión liviana 720p del video que enviaste). Para cambiarlo, reemplaza ese
+  archivo (conviene que pese pocos MB) y la imagen video/portada.jpg. Se reproduce solo, sin sonido y
+  en bucle; el botón del video lo pausa.
+
+GALERÍA
+  Se muestran 12 fotos y el botón "Ver las 30 fotos" despliega el resto. Para cambiar fotos, reemplaza los
+  archivos de images/galeria/ o edita la lista "fotos" en js/main.js.
+
+HOSPEDAJE (hoteles)
+  Ya están cargados los 6 hoteles con sus fotos (images/hoteles/<hotel>/1.jpg, 2.jpg ...; la 1 es la portada).
+  Los datos se editan en js/main.js, lista  hoteles: [ ... ]  (nombre, destino, descripción, servicios, precio).
+  Para agregar un hotel: copia un bloque, cambia los datos y crea su carpeta de fotos en images/hoteles/.
+  Los "servicios" y descripciones salieron de las fotos: revísalos y corrígelos con la información real.
+
+MASCOTA (megaterio de la Tatacoa)
+  Está dibujado en el index.html (bloque "MASCOTA") y se anima con el CSS. Sus diálogos
+  se editan en js/main.js, en las listas SECCIONES y DATOS.
+
+INSTAGRAM Y UBICACIÓN
+  Instagram: https://www.instagram.com/info.villatours.huila  (js/main.js, línea instagram)
+  Ubicación: enlace de Google Maps de la agencia                (js/main.js, línea mapa)
+  Aparecen en el encabezado, en la sección "Contacto y ubicación" y en el pie de página.
+  Opcionales en js/main.js: horario (se muestra en Contacto) y rnt (se muestra en el pie).
+
+EMPRESA (menú Empresa, tres apartados independientes en index.html)
+  1. Quiénes somos  2. Misión y visión  3. Información legal (RNT, RUT y políticas).
+  RNT: datos del certificado. Al renovarlo, actualiza la vigencia y reemplaza images/respaldo/certificado-rnt.jpg
+  y documentos/certificado-rnt.pdf. RUT: se muestra el NIT; para agregar el documento, ponlo en documentos/
+  y escribe su ruta en js/main.js (línea rut). Las cifras de "Quiénes somos" (3, 7, 6) están en index.html.
+  Museo de la Totuma: fotos en images/museos/totuma/ (lista "galerias" en js/main.js).
+
+FOTOS POR LUGAR (lista "galerias" en js/main.js; la 1.jpg es la portada de la tarjeta)
+  images/museos/victoria/   Museo de La Victoria (14 fotos)
+  images/observatorio/      Observatorio Astronómico (33 fotos)
+  images/rivera/termales/   Baños termales de La Rivera (3 fotos)
+  images/rivera/cascadas/   Cascadas de La Rivera (3 fotos)
+  Para agregar fotos: ponlas en la carpeta con el siguiente número y cambia nums(N) en js/main.js.
+
+HOTELES: AIRE ACONDICIONADO Y PISCINA
+  En js/main.js, cada hotel tiene  destacados: ["Aire acondicionado", "Piscina"]  (se muestran resaltados en naranja).
+  Están puestos en los hoteles de Villavieja y La Rivera.
+
+PAQUETES (index.html, sección Paquetes)
+  San Agustín: anillo turístico en 4x4, Parque Arqueológico y city tour. La Rivera: termales y cascadas.
+  Villavieja: 5 caminatas ecológicas (+ vereda Doche) y la piscina natural de lodoterapia.
+
+PÁGINAS LEGALES (carpeta legal/)
+  privacidad.html, cookies.html, terminos.html y aviso-legal.html son borradores generales.
+  Completa lo marcado en amarillo ([RAZÓN SOCIAL], [NIT], [NÚMERO RNT], [CORREO], pagos y cancelaciones)
+  y pide que un abogado las revise antes de publicar.
+
+WHATSAPP
+  Configurado: +57 320 813 3818 (js/main.js, línea whatsapp).
+
+PARA PUBLICARLA
+  Sube toda la carpeta a tu hosting (o a Netlify / GitHub Pages / Cloudflare Pages).
+
+
+FOTOS Y LÍMITE DE 100 ARCHIVOS DE GITHUB
+  Esta versión tiene menos de 100 archivos en total, para poder subirla de una vez a GitHub.
+  Fotos escogidas: galería 10, observatorio 12, Museo de La Victoria 8 (las mejores de cada tema).
+  Si agregas fotos, cuida que el total de archivos del proyecto no pase de 100 (cuenta todos, de todas las carpetas).
+  Las fotos están numeradas sin huecos (1.jpg, 2.jpg...). Si agregas o quitas, ajusta el número en nums(N) de js/main.js.
+  Galería: tiene temas (Nuestros viajes, Cielo de Villavieja, Museo de La Victoria, La Rivera, Museo de la Totuma). Lista en TEMAS de js/main.js.
+
+CRÉDITOS
+  Astrofotografías: Guillermo García, astrónomo · Observatorio Astronómico Profesional VyctoriaStars Tatacoa.
+  Aparece en la tarjeta del observatorio, en la galería (tema Cielo de Villavieja), en el visor de fotos y en el pie de página.
+  Para cambiar el texto: CONFIG.galerias.observatorio.credito en js/main.js, y en index.html (credGal, cred-foto y cred-pie).
